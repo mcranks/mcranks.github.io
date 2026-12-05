@@ -5,7 +5,7 @@
     "country": "United States",
     "region": "North America",
     "stats": {
-      "pvp": 8.5,
+      "pvp": 8.3,
       "knowledge": 8.9,
       "traps": -1,
       "parkour": 9.3,
@@ -15,7 +15,7 @@
       "reflection": 8.8,
       "speedrun": 9.1,
       "manhunt": 10,
-      "speeding": -1
+      "speeding": 7.8
     },
     "title": "Legend+"
   },
@@ -25,7 +25,7 @@
     "country": "United States",
     "region": "North America",
     "stats": {
-      "pvp": 9.3,
+      "pvp": 8.9,
       "knowledge": 8.2,
       "traps": -1,
       "parkour": -1,
@@ -46,12 +46,12 @@
     "region": "North America",
     "stats": {
       "pvp": 9.59,
-      "knowledge": 8.5,
+      "knowledge": 9,
       "traps": -1,
       "parkour": -1,
       "pvpiq": 9.36,
       "aim": 8,
-      "mlg": 6.1,
+      "mlg": 7.1,
       "reflection": 8.60,
       "speedrun": -1,
       "manhunt": -1,
@@ -65,7 +65,7 @@
     "country": "Spain",
     "region": "Europe",
     "stats": {
-      "pvp": 8.9,
+      "pvp": 9.2,
       "knowledge": 8.0,
       "traps": -1,
       "parkour": -1,
@@ -110,7 +110,7 @@
       "traps": -1,
       "parkour": -1,
       "pvpiq": 7.3,
-      "aim": 8.1,
+      "aim": 8.3,
       "mlg": -1,
       "reflection": 7.6,
       "speedrun": -1,
@@ -146,7 +146,7 @@
     "region": "South America",
     "stats": {
       "pvp": 8.9,
-      "knowledge": 6.6,
+      "knowledge": 7,
       "traps": -1,
       "parkour": 6.8,
       "pvpiq": 8.7,
@@ -172,10 +172,10 @@
       "pvpiq": 7.6,
       "aim": 8.98,
       "mlg": 7.5,
-      "reflection": 8.7,
+      "reflection": 9,
       "speedrun": -1,
       "manhunt": -1,
-      "speeding": 6.6
+      "speeding": -1
     },
     "title": "Master"
   },
@@ -197,7 +197,7 @@
       "manhunt": -1,
       "speeding": -1
     },
-    "title": "Rank Reset"
+    "title": "Tier Reset"
   },
   {
     "nickname": "JudeLow",
@@ -265,19 +265,19 @@
     "country": "United States",
     "region": "North America",
     "stats": {
-      "pvp": 7.8,
-      "knowledge": 7.1,
+      "pvp": 7.9,
+      "knowledge": 7.3,
       "traps": -1,
       "parkour": -1,
       "pvpiq": 7.5,
       "aim": 8.1,
-      "mlg": 6.3,
+      "mlg": 6.7,
       "reflection": 7.1,
       "speedrun": -1,
       "manhunt": -1,
       "speeding": -1
     },
-    "title": "Pro"
+    "title": "Master"
   },
   {
     "nickname": "Sapnap",
@@ -325,19 +325,19 @@
     "country": "Brazil",
     "region": "South America",
     "stats": {
-      "pvp": 5.9,
+      "pvp": 6.5,
       "knowledge": 5.1,
-      "traps": 1.2,
+      "traps": -1,
       "parkour": 6.1,
       "pvpiq": 5.21,
-      "aim": 4.59,
-      "mlg": 5.3,
+      "aim": 5.9,
+      "mlg": 4.8,
       "reflection": 4.6,
-      "speedrun": 2.1,
-      "manhunt": 4.3,
+      "speedrun": -1,
+      "manhunt": 3.5,
       "speeding": -1
     },
-    "title": "Beginner"
+    "title": "Intermediate"
   },
   {
     "nickname": "MIGUEL030",
@@ -349,8 +349,8 @@
       "knowledge": 4.4,
       "traps": -1,
       "parkour": 5.87,
-      "pvpiq": 4.93,
-      "aim": 4.78,
+      "pvpiq": 4.43,
+      "aim": 4.68,
       "mlg": 5.6,
       "reflection": 4.35,
       "speedrun": -1,
@@ -406,16 +406,16 @@
     "region": "South America",
     "stats": {
       "pvp": 7.6,
-      "knowledge": 8.0,
+      "knowledge": 8.8,
       "traps": -1,
-      "parkour": 7.5,
-      "pvpiq": 7.8,
-      "aim": 7.31,
-      "mlg": 8.82,
-      "reflection": 6.5,
-      "speedrun": 3.84,
+      "parkour": 8.9,
+      "pvpiq": 9.1,
+      "aim": 7.4,
+      "mlg": 8.9,
+      "reflection": 6.8,
+      "speedrun": 3.4,
       "manhunt": 4.8,
-      "speeding": 5.5
+      "speeding": 9
     },
     "title": "Pro"
   },
@@ -425,7 +425,7 @@
     "country": "Brazil",
     "region": "South America",
     "stats": {
-      "pvp": 6.16,
+      "pvp": 6.76,
       "knowledge": 6.11,
       "traps": -1,
       "parkour": 6.69,
@@ -465,38 +465,58 @@
     "country": "Argentina",
     "region": "South America",
     "stats": {
-      "pvp": 7.0,
-      "knowledge": -1,
+      "pvp": 8.4,
+      "knowledge": 7.9,
       "traps": -1,
       "parkour": -1,
-      "pvpiq": 6.8,
-      "aim": -1,
+      "pvpiq": 8,
+      "aim": 7.7,
       "mlg": -1,
-      "reflection": -1,
+      "reflection": 7.8,
       "speedrun": -1,
       "manhunt": -1,
       "speeding": -1
     },
-    "title": "Pro"
+    "title": "Master"
   },
   {
-    "nickname": "ambicionado",
+    "nickname": "MilanesaCyborg",
+    "real_name": "Unknown",
+    "country": "Argentina",
+    "region": "South America",
+    "stats": {
+      "pvp": 8.8,
+      "knowledge": 7.9,
+      "traps": -1,
+      "parkour": -1,
+      "pvpiq": 8.2,
+      "aim": 7.9,
+      "mlg": -1,
+      "reflection": 8.2,
+      "speedrun": -1,
+      "manhunt": -1,
+      "speeding": -1
+    },
+    "title": "Master"
+  },
+  {
+    "nickname": "Mubraa",
     "real_name": "Unknown",
     "country": "Brazil",
     "region": "South America",
     "stats": {
-      "pvp": 6.70,
-      "knowledge": 6.70,
+      "pvp": 8.7,
+      "knowledge": 7.6,
       "traps": -1,
       "parkour": -1,
-      "pvpiq": 6.35,
-      "aim": 7.0,
+      "pvpiq": 8.5,
+      "aim": 8,
       "mlg": -1,
-      "reflection": 6.75,
+      "reflection": 8.0,
       "speedrun": -1,
       "manhunt": -1,
       "speeding": -1
     },
-    "title": "Pro"
+    "title": "Master"
   }
 ]
